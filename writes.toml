@@ -32,7 +32,8 @@ local = ["auth-sync", "connect", "attachments"]
 read = ["connect-status"]
 
 [fbarchive-cli]
-local = ["import"]
+# `open` starts the local viewer in the background.
+local = ["import", "open"]
 
 [franc-tireur-cli]
 local = ["dump", "pdf", "page"]
