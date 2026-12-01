@@ -21,7 +21,7 @@ local = ["export-likes", "download", "auth-sync"]
 
 [doctolib-cli]
 read = ["connect"]
-local = ["download"]
+local = ["download", "auth-sync"]
 
 [ecoledirecte-cli]
 outward = ["mark"]
